@@ -1,11 +1,14 @@
 {  
-  "06-des-2026": {"title": "HARI MINGGU ADVEN II", "date": "2026-12-06", "originalFilename": "06-des-2026.mdx"},
-  "13-des-2026": {"title": "HARI MINGGU ADVEN III", "date": "2026-12-13", "originalFilename": "13-des-2026.mdx"},
   "20-des-2026": {"title": "HARI MINGGU ADVEN IV", "date": "2026-12-20", "originalFilename": "20-des-2026.mdx"},
   "24-des-2026": {"title": "MISA MALAM NATAL", "date": "2026-12-24", "originalFilename": "24-des-2026.mdx"},
   "25-des-2026-1": {"title": "MISA HARI RAYA NATAL - MISA FAJAR", "date": "2026-12-25", "originalFilename": "25-des-2026-1.mdx"},
   "25-des-2026-2": {"title": "MISA HARI RAYA NATAL - MISA SIANG", "date": "2026-12-25", "originalFilename": "25-des-2026-2.mdx"},
-  "27-des-2026": {"title": "PESTA KELUARGA KUDUS: YESUS, MARIA, YUSUF", "date": "2026-12-27", "originalFilename": "27-des-2026.mdx"}
+  "27-des-2026": {"title": "PESTA KELUARGA KUDUS: YESUS, MARIA, YUSUF", "date": "2026-12-27", "originalFilename": "27-des-2026.mdx"},
+  "3-jan-2027" : {"title": "HARI RAYA PENAMPAKAN TUHAN", "date": "2027-01-03", "originalFilename": "03-jan-2027.mdx"},
+  "10-jan-2027": {"title": "PESTA PEMBAPTISAN TUHAN", "date": "2027-01-10", "originalFilename": "10-jan-2027.mdx"},
+  "17-jan-2027": {"title": "HARI MINGGU BIASA II", "date": "2027-01-17", "originalFilename": "17-jan-2027.mdx"},
+  "24-jan-2027": {"title": "HARI MINGGU BIASA III", "date": "2027-01-24", "originalFilename": "24-jan-2027.mdx"},
+  "31-jan-2027": {"title": "HARI MINGGU BIASA IV", "date": "2027-01-31", "originalFilename": "31-jan-2027.mdx"}
 
 }
         
